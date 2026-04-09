@@ -1,0 +1,21 @@
+{
+    "db": "sqlite",
+
+    "body": {
+        "name": "myDB.db",
+        "tables": {
+            "messages": {
+                "colums": {
+                    "Id": {
+                        "type": "int",
+                        "primary": true,
+                        "autoincrement": true
+                    },
+                    "text": {
+                        "type": "text"
+                    }
+                }
+            }
+        }
+    }
+}
